@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Mini Culculater</h1>
+      <div class="num">
+        <input type="number" name="" id="num1" placeholder="First Number" />
+        <input type="number" name="" id="num2" placeholder="Last Number" />
+      </div>
+      <div class="button-group">
+        <button id="add" onclick="add()">+</button>
+        <button id="sub" onclick="sub()">-</button>
+        <button id="mul" onclick="mul()">*</button>
+        <button id="divid" onclick="divid()">/</button>
+      </div>
+
+      <div class="result">Result:</div>
+      <input type="number" id="result" readonly />
+      <div class="clear">
+        <button id="clearfile" onclick="clearfile()">Clear</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
